@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-15",
+  "updated_at": "2026-12-21",
   "user": "prabhuramkarki",
   "metrics": {
     "public_repos": 28,
@@ -185,7 +185,7 @@
       "url": "https://github.com/prabhuramkarki/prabhuramkarki",
       "default_branch": "main",
       "created_at": "2023-04-17T08:09:38Z",
-      "pushed_at": "2026-12-07T18:45:07Z",
+      "pushed_at": "2026-12-15T00:55:01Z",
       "stars": 0,
       "fork": false
     },
@@ -325,36 +325,12 @@
     }
   ],
   "activity": {
-    "window_start": "2026-11-16",
-    "window_end": "2026-12-15",
+    "window_start": "2026-11-22",
+    "window_end": "2026-12-21",
     "events_returned": 2,
     "events_count": 0,
     "limited": false,
     "days": [
-      {
-        "date": "2026-11-16",
-        "count": 0
-      },
-      {
-        "date": "2026-11-17",
-        "count": 0
-      },
-      {
-        "date": "2026-11-18",
-        "count": 0
-      },
-      {
-        "date": "2026-11-19",
-        "count": 0
-      },
-      {
-        "date": "2026-11-20",
-        "count": 0
-      },
-      {
-        "date": "2026-11-21",
-        "count": 0
-      },
       {
         "date": "2026-11-22",
         "count": 0
@@ -449,6 +425,30 @@
       },
       {
         "date": "2026-12-15",
+        "count": 0
+      },
+      {
+        "date": "2026-12-16",
+        "count": 0
+      },
+      {
+        "date": "2026-12-17",
+        "count": 0
+      },
+      {
+        "date": "2026-12-18",
+        "count": 0
+      },
+      {
+        "date": "2026-12-19",
+        "count": 0
+      },
+      {
+        "date": "2026-12-20",
+        "count": 0
+      },
+      {
+        "date": "2026-12-21",
         "count": 0
       }
     ]
